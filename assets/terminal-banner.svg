@@ -1,0 +1,25 @@
+<svg width="900" height="360" viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="898" height="358" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="36" fill="#000000"/>
+  <circle cx="24" cy="19" r="6" fill="#ffffff"/>
+  <circle cx="46" cy="19" r="6" fill="#ffffff" fill-opacity="0.6"/>
+  <circle cx="68" cy="19" r="6" fill="#ffffff" fill-opacity="0.3"/>
+  <text x="450" y="24" font-family="monospace" font-size="13" fill="#ffffff" text-anchor="middle">salik@github ~ </text>
+
+  <text x="30" y="80" font-family="monospace" font-size="16" fill="#000000">$ whoami</text>
+  <text x="30" y="105" font-family="monospace" font-size="15" fill="#555555">ai/ml engineer, solo building multiple things, karachi</text>
+
+  <text x="30" y="145" font-family="monospace" font-size="16" fill="#000000">$ currently --building</text>
+  <text x="30" y="170" font-family="monospace" font-size="15" fill="#555555">geo saas. monitor -> diagnose -> plan -> execute -> verify</text>
+
+  <text x="30" y="210" font-family="monospace" font-size="16" fill="#000000">$ stack --list</text>
+  <text x="30" y="235" font-family="monospace" font-size="15" fill="#555555">python, typescript, langgraph, mcp, rag, fastapi, nextjs, postgres, pinecone</text>
+
+  <text x="30" y="275" font-family="monospace" font-size="16" fill="#000000">$ status</text>
+  <text x="30" y="300" font-family="monospace" font-size="15" fill="#555555">probably rewatching a movie while something trains in the background</text>
+
+  <text x="30" y="335" font-family="monospace" font-size="16" fill="#000000">$</text>
+  <rect x="48" y="321" width="10" height="17" fill="#000000">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
